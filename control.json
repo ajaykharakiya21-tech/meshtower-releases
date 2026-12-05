@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "seq": 2,
-  "mode": "LOCKDOWN_TEMP",
+  "seq": 3,
+  "mode": "ACTIVE",
   "latestVersionCode": 1,
   "minSupportedVersionCode": 1,
   "latestVersionName": "1.0.0",
   "downloadUrl": "https://github.com/ajaykharakiya21-tech/meshtower-releases/releases/latest",
-  "message": "Security maintenance test in progress.",
+  "message": "MeshTower is active.",
   "changelog": "Initial v1.0.0 release",
-  "issuedAtMs": 1796439030781,
-  "signatureB64": "cxbboZq6e2EOzj4VWngjgRzpDCDF2K8fEJDBKVvdqpWRuVYjJC7/PemWWw2UmXl4w0RyZUOSOeNhAlD9/lkEBQ=="
+  "issuedAtMs": 1796439401850,
+  "signatureB64": "pIC77ftHwvZ9O0EckhKYie5gQLAEDB4AFCLI0stz/15DRGZ4qpwhebQ9SDYeo5LOJGFO0/SU5gcErgcQRO0TBw=="
 }
