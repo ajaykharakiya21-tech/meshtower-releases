@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "seq": 1,
+  "mode": "ACTIVE",
+  "latestVersionCode": 1,
+  "minSupportedVersionCode": 1,
+  "latestVersionName": "1.0.0",
+  "downloadUrl": "https://github.com/ajaykharakiya21-tech/meshtower-releases/releases/latest",
+  "message": "MeshTower is active.",
+  "changelog": "Initial v1.0.0 release",
+  "issuedAtMs": 1796437799910,
+  "signatureB64": "RbpZ8uzF1twpoSVpQ7j8RzM3+THynjshK1J4OOpIMUkTFtm9rdUVjAtUJFznj+9t6gJutV/twkL8+dIsypqPAQ=="
+}
